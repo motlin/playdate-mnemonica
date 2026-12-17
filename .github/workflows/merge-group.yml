@@ -50,7 +50,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: reviewdog/action-yamllint@3224b47de22a2fd9c8c0fbc120e6d0049d1f5060 # v1.25.2
+      - uses: reviewdog/action-yamllint@b2c5cf322ce44e2ef076279842f3feb41ae92a70 # v1.26.1
         with:
           reporter: github-pr-check
           fail_on_error: true
